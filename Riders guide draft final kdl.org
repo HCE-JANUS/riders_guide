@@ -39,11 +39,7 @@ Hamilton County Express provides regional public transportation for all communit
 # section, and a short note on what changed. Newest entry on top. This
 # comment isn't exported; only the list below is.
 #+begin_recentupdates
-- *2026-10-12* — [[Disclosure: Transportation Advisory Committee][Transportation Advisory Committee]] meeting date changed: the September 25th meeting moved to Thursday, October 15th.
-- *2026-09-14* — [[Hours of Operation and Holidays][Hours of Operation and Holidays]] updated with the 2027 holiday service schedule.
-- *2026-09-14* — New [[Hamilton County Express Service Area][Hamilton County Express Service Area]] connection point: One-Call Connect, a CIRTA-administered pilot service linking Hamilton and Hancock counties.
-- *2026-09-08* — New [[Policy: Multi-Step Rides][Policy: Multi-Step Rides]]: HCE will schedule trips from an origin to a destination and back, but not trips that add a third stop before returning home.
-- *2026-09-08* — Guide redesigned for in-app viewing: new table of contents, readable code/quote formatting, and pages that fit the screen inside the HCE Rides app.
+- *2026-12-01* — [[Hamilton County Express Service Area][Hamilton County Express Service Area]]: the One-Call Connect (CIRTA) pilot ends on January 4, 2027 and will not continue with Hamilton County Express.
 #+end_recentupdates
 
 * Understanding the Hamilton County Express Transportation Service
@@ -133,7 +129,7 @@ Currently HCE provides service connections to the following surrounding counties
   + *Zionsville Presbyterian Church* 4775 West 116th Street, Zionsville, IN 46077
 - *Madison Co.* - Transportation for Rural Areas of Madison Co. (TRAM) ([[https://www.cirta.us/county-connect/transportation-resources/tram/][TRAM web site]]). +1 (855) 743-3843. HCE provides service connections to and from the following (TRAM) connecting location in Pendleton:
   + *Loves Travel Stop* 9000 Interpark Dr., Pendleton, IN 46064
-- *Hancock County* - One-Call Connect ([[file:one-call-connect.html][One-Call Connect web site]]), a pilot service administered by CIRTA, coordinating trips between an address in Hamilton County and an address in Hancock County. HCE and RIDE Hancock vehicles transfer riders at:
+- *Hancock County* - *Ending January 4, 2027:* the One-Call Connect pilot ends on January 4, 2027 and will not continue with Hamilton County Express. One-Call Connect ([[file:one-call-connect.html][One-Call Connect web site]]), a pilot service administered by CIRTA, coordinating trips between an address in Hamilton County and an address in Hancock County. HCE and RIDE Hancock vehicles transfer riders at:
   + *Leo's Market and Eatery* 8956 N 600 W, McCordsville, IN 46055
 
   Cost is $8.00 per trip (covers both legs, one-way; round trip is $16). All bookings, cancellations, and trip changes must go through CIRTA directly at +1 (317) 327-7433 — HCE dispatch cannot make these changes.
