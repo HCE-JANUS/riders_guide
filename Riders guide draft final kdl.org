@@ -39,6 +39,7 @@ Hamilton County Express provides regional public transportation for all communit
 # section, and a short note on what changed. Newest entry on top. This
 # comment isn't exported; only the list below is.
 #+begin_recentupdates
+- *2026-12-18* — [[Disclosure: Transportation Advisory Committee][Disclosure: Transportation Advisory Committee]]: the 2027 Advisory Committee meetings are Thursdays, April 15, July 15, October 14, and December 16, each starting at 9:00 AM. Meetings are open to the public and can be attended online through Microsoft Teams.
 - *2026-12-01* — [[Hamilton County Express Service Area][Hamilton County Express Service Area]]: the One-Call Connect (CIRTA) pilot ends on January 4, 2027 and will not continue with Hamilton County Express.
 #+end_recentupdates
 
